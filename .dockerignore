@@ -1,0 +1,25 @@
+.states/
+.web/
+.env
+.env.*
+!.env.example
+*api*key*
+*secret*
+*token*
+*credential*
+*WITH API KEYS*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.git/
+.gitignore
+tests/
